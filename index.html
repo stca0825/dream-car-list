@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dream car list</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section id="add-car-section">
+        <header>
+          <h1>My Dream Car List</h1>
+        </header>
+        <div id="filters">
+          <select id="modelFilter">
+            <option value="">All Models</option>
+          </select>
+          <select id="yearFilter">
+            <option value="">All Years</option>
+          </select>
+          <select id="countryFilter">
+            <option value="">All Countries</option>
+          </select>
+        </div>
+        <form id="add-car-form">
+          <input type="text" id="car-name" placeholder="Car Name" required />
+          <input type="text" id="car-model" placeholder="Car Model" required />
+          <input
+            type="number"
+            id="car-year"
+            placeholder="Production Year"
+            required
+            min="1886"
+            max="2026"
+          />
+          <input
+            type="text"
+            id="car-country"
+            placeholder="Country of Origin"
+            required
+          />
+          <button type="submit" id="submit-btn">Add Car</button>
+        </form>
+        <ul id="car-list"></ul>
+      </section>
+    </main>
+  </body>
+</html>
